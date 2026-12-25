@@ -33,10 +33,25 @@ Learn the field before asking about it. Search in the user's language as well as
 | Look for | Where | It feeds |
 | --- | --- | --- |
 | **Rules**: laws, licences, limits, tax, data protection, required reports | The regulator and the text of the law, for the user's country, still in force | What the app must do or may not do |
-| **Similar apps**: features, price, strengths, and what users complain about | Product and help pages, store reviews, forums, local and international | What is expected, what to do better, what to leave out |
+| **Similar apps**: features, business rules, step-by-step flows, screens, price, strengths, and what users complain about | Help centres, user manuals, tutorial videos, terms and fee pages, demos, store reviews, forums, open-source code; local and international | The comparison below |
 | **Real practice**: who does what, on which paper or spreadsheet, at which busy moments, and the words they use | Manuals, procedures, sample forms and reports, training material, studies | Flows, roles, and terms for the glossary |
 
 For a new app, call the Skill tool with "research" so the findings stay in the repo as a cited file, and wait for it to finish. For a feature in an existing app, build on that file and research only what the feature adds.
+
+### Compare similar apps
+
+Pick three to five apps, with at least one from the user's country when there is one, and at least one known for doing this well. For each main feature, put them side by side:
+
+| Aspect | Record per app |
+| --- | --- |
+| **Features** | What it offers here, and what it leaves out |
+| **Business rules** | How it calculates, limits, rounds, charges, approves, cancels and closes; defaults, and what the customer can set. Write formulas out with a small worked number |
+| **Flow** | Each step in order, who does it, what the app checks, and where it branches or waits |
+| **Screens** | How the step looks and is arranged, as input for the design branch |
+
+Then mark for each aspect where the apps agree, where they differ, and which complaints trace back to it. Agreement becomes your recommended answer. Each difference that matters becomes a question in step 2, with the variants as options: what each does, which app does it, what it gains and costs, and the one you recommend for this user. A rule from another app gives way to the law and to how the user's own business works.
+
+Record only what a source shows. Rules are often unpublished, so write "not found" for those cells. Learn from the pattern and write this app's own wording and look.
 
 ### The design
 
@@ -48,13 +63,17 @@ Find, research and rank the incidents, following steps 1 and 2 of [RISK-BRANCH.m
 
 ### Report back
 
-Send the user a short summary before the first round: at most ten findings that shape this app, each in a sentence or two with its link, then what you could not find or verify. Say which findings already answer a question, so the user can correct them. Start the first round right after it, in the same message when that stays readable.
+Send the user a short summary before the first round: at most ten findings that shape this app, each in a sentence or two with its link, then what you could not find or verify. Say which findings already answer a question, so the user can correct them. Attach or link the full comparison. Start the first round right after it, in the same message when that stays readable.
 
-Done when all three rows of the kind-of-app table have findings or a note that nothing reliable was found, every row of [DESIGN-BRANCH.md](DESIGN-BRANCH.md) is marked settled (with where), open (with a recommendation), or not applicable, step 1 of the risk branch meets its own completion rule, and the summary has been sent.
+Done when all three rows of the kind-of-app table have findings or a note that nothing reliable was found, every main feature has its comparison with each cell filled or marked not found, every row of [DESIGN-BRANCH.md](DESIGN-BRANCH.md) is marked settled (with where), open (with a recommendation), or not applicable, step 1 of the risk branch meets its own completion rule, and the summary has been sent.
 
 ## 2. Grill, with both branches
 
-Call the Skill tool twice, for "grilling" and "domain-modeling". They run the interview and its records, exactly as in `/grill-with-docs`. When the product side is already settled, grill only what the two branches leave open.
+Call the Skill tool twice, for "grilling" and "domain-modeling". They run the interview and its records, exactly as in `/grill-with-docs`. When the product side is already settled, grill only what the comparison and the two branches leave open.
+
+### Choices from the comparison
+
+Ask the differences found in step 1 as choices, together with the product question they belong to. Show the variants in the user's terms, with a worked example for a calculation and a short numbered list for a flow. The user may pick one, mix them, or describe their own.
 
 ### Design branch
 
